@@ -10,12 +10,6 @@ An end-to-end data analysis project on Netflix's global content catalog, built u
 
 ![Netflix Dashboard](Netflix_Dashboard.png)
 
-**Closer look:**
-
-![Dashboard Top](Netflix_Dashboard_Top.png)
-![Dashboard Bottom](Netflix_Dashboard_Bottom.png)
-
----
 
 ## 📊 Project Overview
 
